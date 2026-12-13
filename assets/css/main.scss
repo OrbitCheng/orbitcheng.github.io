@@ -107,3 +107,52 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+/* Personal homepage typography */
+html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    line-height: 1.7;
+}
+
+.page__content {
+    h1 {
+        font-size: 1.5rem;
+        font-weight: 650;
+        letter-spacing: -0.025em;
+        line-height: 1.3;
+    }
+
+    p, li, dl {
+        line-height: 1.75;
+    }
+
+    strong {
+        font-weight: 600;
+    }
+
+    #about-me {
+        margin-top: 0;
+        &:before {
+            height: 2em;
+            margin-top: -2em;
+        }
+    }
+}
+
+.sidebar .author__name {
+    font-weight: 650;
+    letter-spacing: -0.025em;
+}
+
+.author__bio, .author__urls {
+    line-height: 1.55;
+}
+
+.greedy-nav a {
+    font-size: 0.95rem;
+    font-weight: 500;
+}
