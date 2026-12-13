@@ -8,10 +8,10 @@
 # Site Settings
 title                    : "Jiucheng"
 description              : "Robotics · Embodied AI · Vision-Language-Action Models"
-repository               : "Jiucheng-night/Jiucheng-night.github.io"
+repository               : "OrbitCheng/orbitcheng.github.io"
 google_scholar_stats_use_cdn : true
 google_scholar_stats_enabled: false
-url: "https://jiucheng-night.github.io"
+url: "https://orbitcheng.github.io"
 baseurl: ""
 
 # google analytics
@@ -40,7 +40,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "Jiucheng-night"
+  github           : "OrbitCheng"
   google_plus      :
   keybase          :
   instagram        :
