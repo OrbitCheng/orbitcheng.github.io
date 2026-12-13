@@ -94,16 +94,17 @@
   img {
     display: block;
     width: 75px;
-    height: 75px;
+    height: auto;
+    aspect-ratio: 1 / 1;
     box-sizing: border-box;
     object-fit: cover;
     object-position: center top;
     border-radius: 50%;
 
     @include breakpoint($large) {
-      width: 175px;
-      height: 175px;
-      padding: 5px;
+      width: 190px;
+      max-width: 100%;
+      padding: 2px;
       border: 1px solid $border-color;
     }
   }
