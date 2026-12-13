@@ -8,25 +8,25 @@ redirect_from:
   - /about.html
 ---
 
-# About Me
+# 👋 About Me {#about-me}
 
 Hi! I'm DingSheng Cheng, a robotics engineering student at [Hunan University](https://www.hnu.edu.cn/), College of Artificial Intelligence and Robotics.
 
 My research interests lie in **embodied AI**, **vision-language-action (VLA) models**, and **robot learning**, with a background in multi-robot coordination, motion planning, and control. I am particularly interested in integrating spatial and geometric priors into learned robotic policies to improve manipulation performance and generalization.
 
-# Research Interests
+# 🔬 Research Interests {#research-interests}
 
 - Vision-language-action models and robotic manipulation
 - Spatial reasoning and geometric priors for embodied AI
 - Multi-robot coordination, motion planning, and control
 
-# News
+# 🔥 News {#news}
 
 - *2026.12* — Exploring prior-guided VLA models for robotic manipulation as my graduation research.
 - *2026.04* — Completed a provincial student innovation training project on cross-domain multi-robot coordination and obstacle avoidance.
 
 {% comment %}
-# Research Projects
+# 📝 Research Projects {#research-projects}
 
 *Project illustrations are schematic.*
 
@@ -65,14 +65,14 @@ Implemented triangular formation control for three WAM-V vessels in VRX using RO
 </div>
 {% endcomment %}
 
-# Honors and Awards
+# 🏆 Honors and Awards {#honors-and-awards}
 
 - National Scholarship, 2024–2025
 - First Prize, Hunan Provincial Undergraduate Mathematics Competition
 - Second-Class Academic Scholarship, Hunan University, 2023–2024
 - Excellent Student, Hunan University, 2024–2025
 
-# Education
+# 🎓 Education {#education}
 
 - **Southeast University** — Incoming
 
