@@ -10,7 +10,7 @@ redirect_from:
 
 # About Me
 
-Hi! I'm Jiucheng, a robotics engineering student at [Hunan University](https://www.hnu.edu.cn/), College of Artificial Intelligence and Robotics.
+Hi! I'm DingSheng Cheng, a robotics engineering student at [Hunan University](https://www.hnu.edu.cn/), College of Artificial Intelligence and Robotics.
 
 My research interests lie in **embodied AI**, **vision-language-action (VLA) models**, and **robot learning**, with a background in multi-robot coordination, motion planning, and control. I am particularly interested in integrating spatial and geometric priors into learned robotic policies to improve manipulation performance and generalization.
 
@@ -69,11 +69,12 @@ Implemented triangular formation control for three WAM-V vessels in VRX using RO
 
 - National Scholarship, 2024–2025
 - First Prize, Hunan Provincial Undergraduate Mathematics Competition
-- Second Prize, Hunan University Mathematics Competition
 - Second-Class Academic Scholarship, Hunan University, 2023–2024
 - Excellent Student, Hunan University, 2024–2025
 
 # Education
+
+- **Southeast University** — Incoming
 
 - **Hunan University**, College of Artificial Intelligence and Robotics
   - B.Eng. in Robotics Engineering

@@ -24,14 +24,14 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "dscheng (程丁胜)"
+  name             : "DingSheng Cheng (程丁胜)"
   avatar           : "images/cds.jpg"
   bio              : "Robotics Engineering, Hunan University"
   location         : "Changsha, China"
   employer         :
   pubmed           : 
   googlescholar    : 
-  email            : 
+  email            : chengdingsheng_hnu@163.com
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
