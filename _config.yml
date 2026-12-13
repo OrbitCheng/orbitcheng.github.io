@@ -24,7 +24,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "DingSheng Cheng (程丁胜)"
+  name             : "DingSheng Cheng"
   avatar           : "images/cds.jpg"
   bio              : "Robotics Engineering, Hunan University"
   location         : "Changsha, China"
