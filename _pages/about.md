@@ -25,6 +25,7 @@ My research interests lie in **embodied AI**, **vision-language-action (VLA) mod
 - *2026.12* — Exploring prior-guided VLA models for robotic manipulation as my graduation research.
 - *2026.04* — Completed a provincial student innovation training project on cross-domain multi-robot coordination and obstacle avoidance.
 
+{% comment %}
 # Research Projects
 
 *Project illustrations are schematic.*
@@ -62,6 +63,7 @@ Implemented triangular formation control for three WAM-V vessels in VRX using RO
 
 </div>
 </div>
+{% endcomment %}
 
 # Honors and Awards
 
