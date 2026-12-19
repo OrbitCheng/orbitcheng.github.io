@@ -76,7 +76,7 @@ Implemented triangular formation control for three WAM-V vessels in VRX using RO
 
 # 🎓 Education {#education}
 
-- **[Southeast University](https://www.seu.edu.cn/)**, School of Automation
+- **Southeast University**, School of Automation
   - Incoming master's student, supervised by [Prof. Hu Cao](https://hucaofighting.github.io/)
 
 - **Hunan University**, College of Artificial Intelligence and Robotics
