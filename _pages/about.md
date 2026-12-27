@@ -72,6 +72,7 @@ Implemented triangular formation control for three WAM-V vessels in VRX using RO
 - National Scholarship, 2024–2025
 - First Prize, Hunan Provincial Undergraduate Mathematics Competition
 - Second-Class Academic Scholarship, Hunan University, 2023–2024
+- Second-Class Academic Scholarship, Hunan University, 2025–2026
 - Excellent Student, Hunan University, 2024–2025
 
 # 🎓 Education {#education}
