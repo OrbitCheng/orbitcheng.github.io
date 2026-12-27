@@ -12,7 +12,7 @@ redirect_from:
 
 Hi! I'm DingSheng Cheng, a robotics engineering student at [Hunan University](https://www.hnu.edu.cn/), College of Artificial Intelligence and Robotics.
 
-I will soon begin my master's studies at the School of Automation, [Southeast University](https://www.seu.edu.cn/), joining the Machine Intelligence and Safety Lab (MIS Lab) under the supervision of [Prof. Hu Cao](https://hucaofighting.github.io/).
+I will soon begin my master's studies at the School of Automation, [Southeast University](https://www.seu.edu.cn/), joining the [Machine Intelligence and Safety Lab (MIS Lab)](https://hucaofighting.github.io/lab.html) under the supervision of [Prof. Hu Cao](https://hucaofighting.github.io/).
 
 My research interests lie in **embodied AI**, **vision-language-action (VLA) models**, and **robot learning**, with a background in multi-robot coordination, motion planning, and control. I am particularly interested in integrating spatial and geometric priors into learned robotic policies to improve manipulation performance and generalization.
 
@@ -77,7 +77,7 @@ Implemented triangular formation control for three WAM-V vessels in VRX using RO
 # 🎓 Education {#education}
 
 - **Southeast University**, School of Automation
-  - Incoming master's student at the Machine Intelligence and Safety Lab (MIS Lab), supervised by [Prof. Hu Cao](https://hucaofighting.github.io/)
+  - Incoming master's student at the [Machine Intelligence and Safety Lab (MIS Lab)](https://hucaofighting.github.io/lab.html), supervised by [Prof. Hu Cao](https://hucaofighting.github.io/)
 
 - **Hunan University**, College of Artificial Intelligence and Robotics
   - B.Eng. in Robotics Engineering
