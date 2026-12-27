@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: "Personal academic homepage of Jiucheng."
+excerpt: "Personal academic homepage of DingSheng Cheng."
 author_profile: true
 redirect_from:
   - /about/

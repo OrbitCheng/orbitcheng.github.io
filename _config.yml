@@ -6,7 +6,7 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "dscheng"
+title                    : "DingSheng Cheng"
 description              : "Robotics · Embodied AI · VLA Models · Control Theory"
 repository               : "OrbitCheng/orbitcheng.github.io"
 google_scholar_stats_use_cdn : true
@@ -26,7 +26,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "DingSheng Cheng"
   avatar           : "images/cds.jpg"
-  bio              : "Robotics Engineering, Hunan University"
+  bio              : "Incoming M.Sc. student at Southeast University (MIS Lab)"
   location         : "Changsha, China"
   employer         :
   pubmed           : 
