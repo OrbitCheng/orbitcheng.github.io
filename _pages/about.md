@@ -16,6 +16,8 @@ I will soon begin my master's studies at the School of Automation, [Southeast Un
 
 My research interests lie in **embodied AI**, **vision-language-action (VLA) models**, and **robot learning**, with a background in multi-robot coordination, motion planning, and control. I am particularly interested in integrating spatial and geometric priors into learned robotic policies to improve manipulation performance and generalization.
 
+You can download my [Curriculum Vitae (CV)](/files/cv.pdf).
+
 # 🔬 Research Interests {#research-interests}
 
 - Vision-language-action models and robotic manipulation
