@@ -80,9 +80,11 @@ Implemented triangular formation control for three WAM-V vessels in VRX using RO
 # 🎓 Education {#education}
 
 - **Southeast University**, School of Automation
+  - Expected Sep. 2027
   - Incoming master's student at the [Machine Intelligence and Safety Lab (MIS Lab)](https://hucaofighting.github.io/lab.html), supervised by [Prof. Hu Cao](https://hucaofighting.github.io/)
 
 - **Hunan University**, College of Artificial Intelligence and Robotics
+  - Sep. 2023 – Jun. 2027 (Expected)
   - B.Eng. in Robotics Engineering
 
 <small>Site design based on [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io).</small>
