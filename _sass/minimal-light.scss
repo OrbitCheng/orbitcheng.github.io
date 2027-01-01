@@ -687,3 +687,9 @@ section h2 {
     margin: 0 auto;
   }
 }
+
+// Make bold emphasis clearly distinct from body text
+strong {
+  font-weight: 600;
+  color: #141414;
+}
