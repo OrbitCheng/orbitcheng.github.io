@@ -596,3 +596,94 @@ header ul {
 header h1 {
   font-size: 24px;
 }
+
+// Top navigation bar
+.top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid $color-border;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.top-nav-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.top-nav .nav-brand {
+  color: $color-heading;
+  font-weight: 600;
+  font-size: 20px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.top-nav .nav-brand:hover {
+  color: $color-link-hover;
+  text-decoration: none;
+}
+
+.top-nav ul {
+  display: flex;
+  align-items: center;
+  gap: 1.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.top-nav li {
+  margin: 0;
+  padding: 0;
+}
+
+.top-nav ul a {
+  display: block;
+  padding: 0.85rem 0;
+  color: #2b3440;
+  font-size: 17px;
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.top-nav ul a:hover {
+  color: $color-link-hover;
+  text-decoration: none;
+}
+
+section h2 {
+  scroll-margin-top: 4.5rem;
+}
+
+@media (min-width: 961px) {
+  header, section {
+    padding-top: 2.6em;
+  }
+}
+
+@media #{$tablet} {
+  .top-nav {
+    margin: 0 -15px;
+  }
+
+  .top-nav-inner {
+    overflow-x: auto;
+  }
+
+  .top-nav .nav-brand {
+    display: none;
+  }
+
+  .top-nav ul {
+    margin: 0 auto;
+  }
+}

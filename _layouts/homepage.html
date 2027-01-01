@@ -34,6 +34,18 @@
     {% endif %}
   </head>
   <body>
+    <nav class="top-nav" aria-label="Main navigation">
+      <div class="top-nav-inner">
+        <a class="nav-brand" href="{{ site.baseurl }}/">{{ site.title }}</a>
+        <ul>
+          <li><a href="#about-me">About Me</a></li>
+          <li><a href="#research-interests">Research Interests</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#honors-and-awards">Honors and Awards</a></li>
+          <li><a href="#education">Education</a></li>
+        </ul>
+      </div>
+    </nav>
     <div class="wrapper">
       <header>
         {% if site.avatar %}
