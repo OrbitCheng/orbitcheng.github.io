@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "DingSheng Cheng"
-excerpt: "Personal academic homepage of DingSheng Cheng."
+excerpt: "DingSheng Cheng — Robotics engineering, embodied AI, vision-language-action models, and multi-robot coordination and control."
 author_profile: true
 redirect_from:
   - /about/
@@ -12,11 +12,11 @@ redirect_from:
 
 Hi! I'm DingSheng Cheng, a robotics engineering student at [Hunan University](https://www.hnu.edu.cn/), College of Artificial Intelligence and Robotics.
 
-I will soon begin my master's studies at the School of Automation, [Southeast University](https://www.seu.edu.cn/), joining the [Machine Intelligence and Safety Lab (MIS Lab)](https://hucaofighting.github.io/lab.html) under the supervision of [Prof. Hu Cao](https://hucaofighting.github.io/).
+I will join the [Machine Intelligence and Safety Lab (MIS Lab)](https://hucaofighting.github.io/lab.html) at the School of Automation, [Southeast University](https://www.seu.edu.cn/) in September 2027, under the supervision of [Prof. Hu Cao](https://hucaofighting.github.io/).
 
 My research interests lie in **embodied AI**, **vision-language-action (VLA) models**, and **robot learning**, with a background in multi-robot coordination, motion planning, and control. I am particularly interested in integrating spatial and geometric priors into learned robotic policies to improve manipulation performance and generalization.
 
-You can download my [Curriculum Vitae (CV)](/files/cv.pdf).
+[Download CV (PDF)](/files/cv.pdf)
 
 # 🔬 Research Interests {#research-interests}
 
@@ -27,7 +27,7 @@ You can download my [Curriculum Vitae (CV)](/files/cv.pdf).
 # 🔥 News {#news}
 
 - *2026.12* — Exploring prior-guided VLA models for robotic manipulation as my graduation research.
-- *2026.04* — Completed a provincial student innovation training project on cross-domain multi-robot coordination and obstacle avoidance.
+- *2026.04* — Led a provincial student innovation training project on cross-domain UAV–USV coordination, developing guiding vector fields with local repulsive fields for obstacle avoidance and validating them in MATLAB and ROS 2 simulations.
 
 {% comment %}
 # 📝 Research Projects {#research-projects}
@@ -73,15 +73,13 @@ Implemented triangular formation control for three WAM-V vessels in VRX using RO
 
 - National Scholarship, 2024–2025
 - First Prize, Hunan Provincial Undergraduate Mathematics Competition
-- Second-Class Academic Scholarship, Hunan University, 2023–2024
-- Second-Class Academic Scholarship, Hunan University, 2025–2026
+- Second-Class Academic Scholarship, Hunan University, 2023–2024, 2025–2026
 - Excellent Student, Hunan University, 2024–2025
 
 # 🎓 Education {#education}
 
 - **Southeast University**, School of Automation
-  - Expected Sep. 2027
-  - Incoming master's student at the [Machine Intelligence and Safety Lab (MIS Lab)](https://hucaofighting.github.io/lab.html), supervised by [Prof. Hu Cao](https://hucaofighting.github.io/)
+  - M.Sc. student (incoming, Sep. 2027) at the [Machine Intelligence and Safety Lab (MIS Lab)](https://hucaofighting.github.io/lab.html), supervised by [Prof. Hu Cao](https://hucaofighting.github.io/)
 
 - **Hunan University**, College of Artificial Intelligence and Robotics
   - Sep. 2023 – Jun. 2027 (Expected)
