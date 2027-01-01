@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-# 👋 About Me {#about-me}
+## 👋 About Me {#about-me}
 
 Hi! I'm DingSheng Cheng, a robotics engineering student at [Hunan University](https://www.hnu.edu.cn/), College of Artificial Intelligence and Robotics.
 
@@ -18,16 +18,16 @@ My research interests lie in **embodied AI**, **vision-language-action (VLA) mod
 
 [Download CV (PDF)](/files/cv.pdf)
 
-# 🔬 Research Interests {#research-interests}
+## 🔬 Research Interests {#research-interests}
 
 - Vision-language-action models and robotic manipulation
 - Spatial reasoning and geometric priors for embodied AI
 - Multi-robot coordination, motion planning, and control
 
-# 🔥 News {#news}
+## 🔥 News {#news}
 
 - *2026.12* — Exploring prior-guided VLA models for robotic manipulation as my graduation research.
-- *2026.04* — Led a provincial student innovation training project on cross-domain UAV–USV coordination, developing guiding vector fields with local repulsive fields for obstacle avoidance and validating them in MATLAB and ROS 2 simulations.
+- *2026.04* — Led a provincial student innovation training project on cross-domain UAV–USV coordination. Designed guiding vector fields with local repulsive fields for obstacle avoidance and validated the approach in MATLAB and ROS 2 simulations.
 
 {% comment %}
 # 📝 Research Projects {#research-projects}
@@ -69,14 +69,14 @@ Implemented triangular formation control for three WAM-V vessels in VRX using RO
 </div>
 {% endcomment %}
 
-# 🏆 Honors and Awards {#honors-and-awards}
+## 🏆 Honors and Awards {#honors-and-awards}
 
 - National Scholarship, 2024–2025
 - First Prize, Hunan Provincial Undergraduate Mathematics Competition
 - Second-Class Academic Scholarship, Hunan University, 2023–2024, 2025–2026
 - Excellent Student, Hunan University, 2024–2025
 
-# 🎓 Education {#education}
+## 🎓 Education {#education}
 
 - **Southeast University**, School of Automation
   - M.Sc. student (incoming, Sep. 2027) at the [Machine Intelligence and Safety Lab (MIS Lab)](https://hucaofighting.github.io/lab.html), supervised by [Prof. Hu Cao](https://hucaofighting.github.io/)
