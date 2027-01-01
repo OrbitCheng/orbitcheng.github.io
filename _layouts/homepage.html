@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ site.title }} | {{ site.affiliation }}</title>
+    <meta name="description" content="{{ site.description }}">
+    {% if site.keywords %}
+    <meta name="keywords" content="{{ site.keywords }}">
+    {% endif %}
+    {% if site.canonical %}
+    <link rel="canonical" href="{{ site.canonical }}"/>
+    {% endif %}
+
+    <link rel="icon" media="(prefers-color-scheme:dark)" href="{{ site.favicon_dark }}" type="image/webp" />
+    <link rel="icon" media="(prefers-color-scheme:light)" href="{{ site.favicon }}" type="image/webp" />
+    <script src="/assets/js/favicon-switcher.js" defer></script>
+
+    <link rel="stylesheet" href="/assets/vendor/academicons/css/academicons.min.css">
+    <link rel="stylesheet" href="/assets/vendor/fontawesome/css/all.min.css">
+
+    {% if site.font == "Sans Serif" %}
+    <link rel="stylesheet" href="/assets/css/font_sans_serif.css">
+    {% else %}
+    <link rel="stylesheet" href="/assets/css/font.css">
+    {% endif %}
+    {% if site.auto_dark_mode %}
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/publications.css">
+    {% else %}
+    <link rel="stylesheet" href="/assets/css/style-no-dark-mode.css">
+    <link rel="stylesheet" href="/assets/css/publications-no-dark-mode.css">
+    {% endif %}
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        {% if site.avatar %}
+        <a class="image avatar"><img src="{{ site.avatar }}" alt="{{ site.title }}" /></a>
+        {% endif %}
+
+        <h1>{{ site.title }}</h1>
+
+        {% if site.position %}
+        <position>{{ site.position }}</position>
+        <br>
+        {% endif %}
+        {% if site.affiliation %}
+        {% if site.affiliation_link %}
+        <a href="{{ site.affiliation_link }}" rel="noopener"><autocolor>{{ site.affiliation }}</autocolor></a>
+        {% else %}
+        <autocolor>{{ site.affiliation }}</autocolor>
+        {% endif %}
+        <br>
+        {% endif %}
+        {% if site.email %}
+        <email>{{ site.email }}</email>
+        {% endif %}
+
+        <br>
+        <br>
+        <div class="social-icons">
+        {% if site.google_scholar %}
+        <a href="{{ site.google_scholar }}" aria-label="Google Scholar" title="Google Scholar">
+          <i class="ai ai-google-scholar" aria-hidden="true"></i>
+        </a>
+        {% endif %}
+
+        {% if site.cv_link %}
+        <a href="{{ site.cv_link }}" aria-label="Curriculum Vitae" title="CV">
+          <i class="ai ai-cv" aria-hidden="true"></i>
+        </a>
+        {% endif %}
+
+        {% if site.github_link %}
+        <a href="{{ site.github_link }}" aria-label="GitHub" title="GitHub">
+          <i class="fab fa-github" aria-hidden="true"></i>
+        </a>
+        {% endif %}
+
+        {% if site.orcid %}
+        <a href="{{ site.orcid }}" aria-label="ORCID" title="ORCID">
+          <i class="ai ai-orcid" aria-hidden="true"></i>
+        </a>
+        {% endif %}
+
+        {% if site.linkedin %}
+        <a href="{{ site.linkedin }}" aria-label="LinkedIn" title="LinkedIn">
+          <i class="fab fa-linkedin" aria-hidden="true"></i>
+        </a>
+        {% endif %}
+
+        {% if site.twitter %}
+        <a href="{{ site.twitter }}" aria-label="X / Twitter" title="X / Twitter">
+          <i class="fab fa-x-twitter" aria-hidden="true"></i>
+        </a>
+        {% endif %}
+        </div>
+        <br>
+      </header>
+      <section>
+        {{ content }}
+
+        <br>
+
+        {% if site.enable_footnote %}
+        <p><small>Powered by Jekyll and <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small></p>
+        {% endif %}
+      </section>
+      <footer></footer>
+    </div>
+  </body>
+</html>
