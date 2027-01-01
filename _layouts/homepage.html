@@ -54,6 +54,18 @@
         {% endif %}
         <br>
         {% endif %}
+        {% if site.position2 %}
+        <position>{{ site.position2 }}</position>
+        <br>
+        {% endif %}
+        {% if site.affiliation2 %}
+        {% if site.affiliation2_link %}
+        <a href="{{ site.affiliation2_link }}" rel="noopener"><autocolor>{{ site.affiliation2 }}</autocolor></a>
+        {% else %}
+        <autocolor>{{ site.affiliation2 }}</autocolor>
+        {% endif %}
+        <br>
+        {% endif %}
         <br>
         <br>
         <div class="social-icons">
