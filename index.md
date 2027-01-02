@@ -18,7 +18,7 @@ My research interests lie in **embodied AI**, **vision-language-action (VLA) mod
 
 ## News
 
-- **[Dec. 2026]** Exploring prior-guided VLA models for robotic manipulation as my graduation research.
+- **[Dec. 2026]** My undergraduate thesis explores how spatial and geometric priors can improve VLA models for robotic manipulation.
 - **[Apr. 2026]** Led a provincial student innovation training project on cross-domain UAV–USV coordination. Designed guiding vector fields with local repulsive fields for obstacle avoidance and validated the approach in MATLAB and ROS 2 simulations.
 
 ## Honors and Awards
