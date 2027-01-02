@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-Hi! I'm DingSheng Cheng, a robotics engineering student at [Hunan University](https://www.hnu.edu.cn/), College of Artificial Intelligence and Robotics.
+Hi! I'm Dingsheng Cheng, a robotics engineering student at [Hunan University](https://www.hnu.edu.cn/), College of Artificial Intelligence and Robotics.
 
 I will join the [Machine Intelligence and Safety Lab (MIS Lab)](https://hucaofighting.github.io/lab.html) at the School of Automation, [Southeast University](https://www.seu.edu.cn/) in September 2027, under the supervision of [Prof. Hu Cao](https://hucaofighting.github.io/).
 
